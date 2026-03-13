@@ -1,9 +1,15 @@
-
+package br.com.fiapride.model;
 
 public class Veiculos {
     private String nome;
     private String placa;
     private  int gasolina;
+
+   public Veiculos(String nome,String placa){
+       this.setNome(nome);
+       this.setPlaca(placa);
+   }
+
 
     public void adicionarCombustivel(int valor) {
         if (valor > 0) {
@@ -19,14 +25,14 @@ public class Veiculos {
     public String getNome(){
         return this.nome;
     }
-    public void setNome(String nome){
+    private void setNome(String nome){
         this.nome = nome;
 
     }
     public String getPlaca(){
         return this.placa;
     }
-    public void setPlaca(String placa){
+    private void setPlaca(String placa){
         this.placa = placa;
     }
 
